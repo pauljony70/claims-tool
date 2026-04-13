@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Claims Tool</title>
+
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        padding: 20px;
+      }
+
+      h2 {
+        color: #0078d4;
+      }
+
+      input,
+      button {
+        padding: 8px;
+        margin-top: 10px;
+        width: 100%;
+      }
+
+      button {
+        background-color: #0078d4;
+        color: white;
+        border: none;
+        cursor: pointer;
+      }
+
+      .result {
+        margin-top: 20px;
+        padding: 10px;
+        background: #f3f3f3;
+      }
+    </style>
+  </head>
+  <body>
+    <h2>🔍 Policy Lookup</h2>
+
+    <input type="text" id="policyId" placeholder="Enter Policy ID" />
+
+    <button onclick="searchPolicy()">Search</button>
+
+    <div class="result" id="result"></div>
+
+    <script>
+      function searchPolicy() {
+        const policyId = document.getElementById("policyId").value;
+
+        if (!policyId) {
+          alert("Please enter a Policy ID");
+          return;
+        }
+
+        // Fake response (demo purpose)
+        document.getElementById("result").innerHTML = `
+                <strong>Policy ID:</strong> ${policyId} <br/>
+                <strong>Status:</strong> Active <br/>
+                <strong>Customer:</strong> John Doe <br/>
+                <strong>Plan:</strong> Premium Auto Insurance
+            `;
+      }
+    </script>
+  </body>
+</html>
